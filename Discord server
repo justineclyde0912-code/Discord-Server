@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Community Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(1200px 600px at 50% -20%, #2b2bff22, transparent), #0f0f12;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: #15151c;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.45);
+      text-align: center;
+    }
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      margin: 0 auto 10px;
+      background: linear-gradient(135deg, #5865F2, #00f2ea);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      letter-spacing: .5px;
+    }
+    h1 { font-size: 20px; margin: 8px 0 4px; }
+    p { font-size: 13px; opacity: .7; margin: 0 0 14px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 16px;
+      margin: 10px 0;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      background: #2d2dff;
+      transition: transform .08s ease, opacity .08s ease;
+    }
+    .btn:hover { opacity: .9; transform: translateY(-1px); }
+    .discord { background: #5865F2; }
+    .roblox { background: #ff4757; }
+    .tiktok { background: #000000; border: 1px solid #2a2a2a; }
+    footer { margin-top: 12px; font-size: 11px; opacity: .55; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">CL</div>
+    <h1>Community Links</h1>
+    <p>Join • Support • Follow</p><a class="btn discord" href="https://discord.gg/QXzGrQrZg" target="_blank" rel="noopener">
+  Join My Discord Server
+</a>
+
+<a class="btn roblox" href="https://www.roblox.com/users/8875677502/profile" target="_blank" rel="noopener">
+  Follow My Roblox Profile
+</a>
+
+<a class="btn tiktok" href="https://www.tiktok.com/@clydxz7?_r=1&_t=ZS-92JsEPOMo8P" target="_blank" rel="noopener">
+  Follow My TikTok
+</a>
+
+<footer>Link hub • Mobile friendly</footer>
+
+  </div>
+</body>
+</html>
